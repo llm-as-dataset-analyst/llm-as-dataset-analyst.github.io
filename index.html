@@ -213,14 +213,15 @@
 
           <div class="card video-shell">
             <h3 style="margin:0; font-family:var(--font-display); font-size:18px; font-weight:700;">ECCV 2024 Presentation</h3>
-            <div class="video-frame">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/pw-ZPzlXtQA"
-                title="LLM as Dataset Analyst — ECCV 2024 Video Presentation"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-              </iframe>
+            <div class="video-frame" id="yt-video-slot">
+              <button class="video-poster-btn" type="button" data-yt-id="pw-ZPzlXtQA" aria-label="Play ECCV 2024 Video Presentation on YouTube">
+                <img src="images/video_poster.jpg" alt="ECCV 2024 Presentation slide preview: Motivation — Analyzing the subpopulation distribution" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="video-poster-scrim" aria-hidden="true"></span>
+                <span class="video-play-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  <span>Play Presentation</span>
+                </span>
+              </button>
             </div>
             <div style="font-size:13px; color:var(--ink-muted);">
               Watch directly on <a href="https://www.youtube.com/watch?v=pw-ZPzlXtQA" target="_blank" rel="noopener">YouTube &rarr;</a>

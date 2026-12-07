@@ -123,4 +123,21 @@
     );
     sections.forEach((sec) => observer.observe(sec));
   }
+
+  // 7. Click-to-play YouTube facade (avoids broken iframe cloud on restricted networks)
+  const posterBtn = document.querySelector('[data-yt-id]');
+  if (posterBtn) {
+    posterBtn.addEventListener('click', () => {
+      const ytId = posterBtn.getAttribute('data-yt-id');
+      const slot = document.getElementById('yt-video-slot');
+      if (!slot || !ytId) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
+      iframe.title = 'LLM as Dataset Analyst — ECCV 2024 Video Presentation';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      slot.textContent = '';
+      slot.appendChild(iframe);
+    });
+  }
 })();
